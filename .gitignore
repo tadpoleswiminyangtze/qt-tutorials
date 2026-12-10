@@ -1,0 +1,36 @@
+# 编译出的可执行文件（Linux 下没有扩展名）
+# 先忽略所有文件，再放行目录和带扩展名的文件；必须放在最前面，后面的规则才能生效
+*
+!*/
+!*.*
+!.gitignore
+
+# qmake 生成的文件
+Makefile*
+.qmake.stash
+.qmake.cache
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+moc_predefs.h
+qrc_*.cpp
+ui_*.h
+*.moc
+
+# Qt Creator 用户配置
+*.pro.user
+*.pro.user.*
+CMakeLists.txt.user*
+*.qbs.user*
+
+# 影子构建目录
+build-*/
+build/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*~
+*.swp
+.DS_Store
