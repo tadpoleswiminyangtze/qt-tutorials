@@ -23,6 +23,8 @@ ui_*.h
 *.pro.user.*
 CMakeLists.txt.user*
 *.qbs.user*
+.qtcreator/
+.qtc_clangd/
 
 # 影子构建目录
 build-*/
