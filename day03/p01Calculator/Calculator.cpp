@@ -5,26 +5,26 @@ Calculator::Calculator(void)
     // 设置窗口标题
     setWindowTitle("计算器");
     // 左操作数
-    QLineEdit* m_editX = new QLineEdit(this);
+    m_editX = new QLineEdit(this);
     // 设置文本对齐
     m_editX->setAlignment(Qt::AlignRight); // 右对齐
     // 设置数字验证器
     m_editX->setValidator(new QDoubleValidator(this));
 
     // 右操作数
-    QLineEdit* m_editY = new QLineEdit(this);
+    m_editY = new QLineEdit(this);
     m_editY->setAlignment(Qt::AlignRight);
     m_editY->setValidator(new QDoubleValidator(this));
 
     // 结果
-    QLineEdit* m_editZ = new QLineEdit(this);
+    m_editZ = new QLineEdit(this);
     m_editZ->setAlignment(Qt::AlignRight);
     m_editZ->setReadOnly(true); // 设置为只读
 
     // "+"
-    QLabel* m_label = new QLabel("+", this);
+    m_label = new QLabel("+", this);
     // "="
-    QPushButton* m_button = new QPushButton("=", this);
+    m_button = new QPushButton("=", this);
     m_button->setEnabled(false); // 设置为禁用
 
     QHBoxLayout* layout = new QHBoxLayout(this);
