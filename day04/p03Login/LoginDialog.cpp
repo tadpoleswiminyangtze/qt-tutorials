@@ -4,7 +4,7 @@ LoginDialog::LoginDialog() : ui(new Ui::LoginDialog)
 {
     ui->setupUi(this);
 
-    connect(ui->buttonBox, SIGNAL(accepted()), this, SLOT(onAccepted()));
+    //connect(ui->buttonBox, SIGNAL(accepted()), this, SLOT(onAccepted()));
     connect(ui->buttonBox, SIGNAL(rejected()), this, SLOT(onRejected()));
 }
 
@@ -14,7 +14,7 @@ LoginDialog::~LoginDialog()
 }
 
 // 处理OK的点击，accepted()信号
-void LoginDialog::onAccepted()
+void LoginDialog::on_buttonBox_accepted()
 {
     if(ui->editUsername->text() == "hola" && ui->editPassword->text() == "123456")
     {

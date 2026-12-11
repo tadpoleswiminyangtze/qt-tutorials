@@ -13,7 +13,7 @@ public:
     ~LoginDialog();
 public slots:
     // 处理OK的点击，accepted()信号
-    void onAccepted();
+    void on_buttonBox_accepted();
     // 处理Cancel按钮的点击，rejected()信号
     void onRejected();
 private:
